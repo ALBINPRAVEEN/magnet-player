@@ -120,7 +120,7 @@ function onTorrent(torrent) {
 	$streamedFileName.html(largestFile.name)
 
 	// Update clipboard share url
-	$('#share-url').val('https://albinpraveen.is-a.dev/magnet-player/#' + torrent.infoHash);
+	$('#share-url').val('https://albinpraveen.com' + torrent.infoHash);
 
 	// Stream the file in the browser
 	largestFile.appendTo('#output')
